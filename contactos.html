@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contacta con Abierto hasta el Amanecer y solicita información para tu evento.">
+<title>Contacto | Abierto hasta el Amanecer</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="stylesheet" href="css/miestilo.css">
+</head>
+<body>
+<header class="site-header">
+ <div class="container nav-wrap">
+  <a class="brand" href="index.html"><img src="img/logo3.png" alt="Logotipo Abierto hasta el Amanecer"><span>ABIERTO HASTA<br>EL AMANECER</span></a>
+  <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><i class="fa fa-bars"></i></button>
+  <nav aria-label="Navegación principal"><ul class="nav-links"><li><a class="" href="index.html">Inicio</a></li><li><a class="" href="nosotros.html">Nosotros</a></li><li><a class="" href="servicios.html">Servicios</a></li><li><a class="" href="productos.html">Productos</a></li><li><a class="active" href="contactos.html">Contacto</a></li></ul></nav>
+ </div>
+</header>
+<main><section class="page-hero"><div class="container"><div class="kicker">Estamos para ayudarte</div><h1>Contacto</h1><p>Cuéntanos qué estás organizando. Con algunos datos iniciales podremos orientarte sobre las alternativas para tu celebración.</p></div></section>
+<section class="section"><div class="container"><div class="row">
+<div class="col-md-5"><div class="kicker">Conversemos</div><h2>Hagamos realidad tu celebración.</h2><p class="muted">Para preparar una propuesta, indícanos el tipo de evento, la fecha tentativa, el lugar y el número aproximado de invitados.</p>
+<div class="contact-box"><h3><i class="fa fa-map-marker"></i> Zona de atención</h3><p>Juliaca y alrededores. La ubicación exacta y las condiciones de atención se coordinan al solicitar información.</p></div><br>
+<div class="contact-box"><h3><i class="fa fa-calendar"></i> Planificación</h3><p>Te recomendamos consultar con anticipación para revisar disponibilidad y organizar los detalles de tu fecha.</p></div>
+</div>
+<div class="col-md-7"><div class="contact-box"><h3>Solicita información</h3><p class="muted">Completa el siguiente formulario. Para habilitar el envío real, configura el correo o número de WhatsApp del negocio en el archivo <code>js/main.js</code>.</p>
+<form id="contact-form">
+<div class="row"><div class="col-sm-6 form-group"><label for="nombre">Nombre *</label><input class="form-control" id="nombre" name="nombre" required placeholder="Tu nombre"></div><div class="col-sm-6 form-group"><label for="correo">Correo electrónico *</label><input class="form-control" id="correo" name="correo" type="email" required placeholder="nombre@correo.com"></div></div>
+<div class="row"><div class="col-sm-6 form-group"><label for="tipo">Tipo de evento *</label><select class="form-control" id="tipo" name="tipo" required><option value="">Selecciona una opción</option><option>Boda o aniversario</option><option>Cumpleaños o fiesta</option><option>Evento corporativo</option><option>Promoción o graduación</option><option>Otro evento</option></select></div><div class="col-sm-6 form-group"><label for="fecha">Fecha tentativa</label><input class="form-control" id="fecha" name="fecha" type="date"></div></div>
+<div class="form-group"><label for="mensaje">Cuéntanos sobre tu evento *</label><textarea class="form-control" id="mensaje" name="mensaje" rows="5" required placeholder="Número aproximado de invitados, lugar, servicios que necesitas..."></textarea></div>
+<button class="btn-main" type="submit">Preparar consulta</button><p id="form-feedback" class="notice" role="status" aria-live="polite"></p>
+</form></div></div></div></div></section></main>
+<footer class="site-footer">
+ <div class="container">
+  <div class="row">
+   <div class="col-sm-4">
+    <div class="footer-brand"><img src="img/logo3.png" alt="Logotipo"></div>
+    <p>Convertimos tus celebraciones en momentos especiales. Planificamos cada detalle para que disfrutes de tu evento de principio a fin.</p>
+   </div>
+   <div class="col-sm-2"><h3>Explora</h3><ul><li><a href="index.html">Inicio</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="productos.html">Productos</a></li><li><a href="contactos.html">Contacto</a></li></ul></div>
+   <div class="col-sm-3"><h3>Celebraciones</h3><ul><li>Bodas y aniversarios</li><li>Fiestas de promoción</li><li>Cumpleaños y reuniones</li><li>Eventos empresariales</li></ul></div>
+   <div class="col-sm-3"><h3>Conversemos</h3><p>Cuéntanos qué deseas celebrar y prepararemos una propuesta de acuerdo con tu fecha, espacio y presupuesto.</p><a href="contactos.html">Solicitar información <i class="fa fa-angle-right"></i></a></div>
+  </div>
+  <div class="copyright">© <span id="year"></span> Abierto hasta el Amanecer. Todos los derechos reservados.</div>
+ </div>
+</footer>
+<script src="js/main.js"></script>
+</body></html>

@@ -1,0 +1,30 @@
+SALÓN DE EVENTOS - ABIERTO HASTA EL AMANECER
+================================================
+
+PÁGINAS
+- index.html: Inicio
+- nosotros.html: Nosotros
+- servicios.html: Servicios
+- productos.html: Productos
+- contactos.html: Contacto
+
+CÓMO PROBAR
+1. Extrae la carpeta del ZIP.
+2. Abre index.html en un navegador moderno.
+3. Navega usando el menú superior y los enlaces del pie de página.
+
+TECNOLOGÍA
+- Bootstrap 3.3.7 (se conserva la hoja de estilos del proyecto original).
+- CSS personalizado en css/miestilo.css.
+- JavaScript sencillo en js/main.js.
+- Se conservan imágenes, logotipo y tipografías del proyecto original.
+
+CONFIGURACIÓN PENDIENTE ANTES DE PUBLICAR
+1. En js/main.js, completa CONTACT_EMAIL o WHATSAPP_NUMBER con los datos oficiales del negocio.
+2. En contactos.html, agrega dirección exacta, teléfonos, correo y redes sociales oficiales cuando sean confirmados.
+3. Revisa que las fotografías correspondan a los servicios y que exista autorización para publicarlas.
+4. Confirma disponibilidad real de mobiliario, productos y paquetes antes de ofrecerlos comercialmente.
+
+El formulario prepara una consulta para correo o WhatsApp una vez configurado el dato correspondiente. Sin esa configuración, muestra un aviso y no simula que el mensaje fue enviado.
+
+Las descripciones de paquetes son referenciales; no se publican precios ni promesas de disponibilidad no confirmadas.
